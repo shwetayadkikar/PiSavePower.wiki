@@ -1,3 +1,4 @@
 Welcome to the PiSavePower wiki!
-# Ciruit Diagram
+# Circuit Diagram
 
+![Circuit Diagram](https://github.com/shwetayadkikar/PiSavePower/blob/master/Docs/circuit%20diagram.PNG)
